@@ -1,0 +1,17 @@
+*.pyc
+*.pyo
+__pycache__/
+
+venv/
+env/
+*.env
+
+*.sqlite3
+*.log
+media/
+staticfiles/
+
+.vscode
+
+.DS_Store
+Thumbs.db
