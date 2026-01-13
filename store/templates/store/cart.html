@@ -1,0 +1,8 @@
+<h2>Your Cart</h2>
+{% if order_items %}
+{% for order_item in order_items %}
+    <p>{{ order_item.item.name }} x {{ order_item.quantity }} - ${{ order_item.item.price }}</p>
+  {% endfor %}
+{% else %}
+  <p>Your cart is empty</p>
+{% endif %}
